@@ -1,0 +1,4 @@
+#qsub -cwd -q st.q -l num_proc=1 -binding linear:1 -l vf=5G -N GRCh38.p13 -o BGI.o.r01.txt -e BGI.e.r01.txt -P P21H10200N0163 submit.r01.pbs
+
+bash NCBI_Marker.sh
+
